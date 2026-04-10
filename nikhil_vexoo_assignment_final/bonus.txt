@@ -1,0 +1,4 @@
+Reasoning-Aware Adapter Design
+
+A classifier detects query type (math, legal, general) and routes to specialized modules.
+Each module handles domain-specific reasoning. The system is modular and extensible.

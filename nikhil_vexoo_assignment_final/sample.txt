@@ -1,0 +1,1 @@
+This is a sample document for testing the ingestion pipeline. It contains general knowledge and some math problems.
